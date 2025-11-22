@@ -1,0 +1,11 @@
+# Core dependencies
+numpy==1.23.5
+tensorflow==2.13.0
+streamlit==1.51.0
+
+# Optional but recommended for nicer UI & markdown support
+rich>=14.2.0
+markdown-it-py>=4.0.0
+pygments>=2.19.2
+mdurl>=0.1.2
+streamlit
